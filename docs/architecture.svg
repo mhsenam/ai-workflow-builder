@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" role="img" aria-label="How ai-workflow-builder works">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#7dd3fc"/>
+    </marker>
+  </defs>
+  <style>
+    .box { fill:#1f2937; stroke:#4b5563; stroke-width:1.5; }
+    .t { fill:#f3f4f6; font-size:14px; font-weight:600; }
+    .s { fill:#9ca3af; font-size:12px; }
+    .arr { stroke:#7dd3fc; stroke-width:1.5; fill:none; marker-end:url(#a); }
+  </style>
+
+  <rect class="box" x="16" y="24" width="170" height="64" rx="10"/>
+  <text class="t" x="101" y="50" text-anchor="middle">Canvas</text>
+  <text class="s" x="101" y="70" text-anchor="middle">React Flow · drag + connect</text>
+
+  <rect class="box" x="242" y="24" width="150" height="64" rx="10"/>
+  <text class="t" x="317" y="50" text-anchor="middle">server.ts</text>
+  <text class="s" x="317" y="70" text-anchor="middle">WebSocket /api/ws</text>
+
+  <rect class="box" x="448" y="24" width="150" height="64" rx="10"/>
+  <text class="t" x="523" y="50" text-anchor="middle">engine.ts</text>
+  <text class="s" x="523" y="70" text-anchor="middle">topological sort</text>
+
+  <rect class="box" x="654" y="24" width="90" height="64" rx="10"/>
+  <text class="t" x="699" y="50" text-anchor="middle">mock LLM</text>
+  <text class="s" x="699" y="70" text-anchor="middle">deterministic</text>
+
+  <path class="arr" d="M186 56 H242"/>
+  <path class="arr" d="M392 56 H448"/>
+  <path class="arr" d="M598 56 H654"/>
+
+  <path class="arr" d="M699 88 V150 H523 V176"/>
+  <path class="arr" d="M523 88 V176"/>
+
+  <rect class="box" x="373" y="176" width="300" height="64" rx="10"/>
+  <text class="t" x="523" y="202" text-anchor="middle">Nodes run in order, one by one</text>
+  <text class="s" x="523" y="222" text-anchor="middle">cycle? the run stops and names it</text>
+
+  <path class="arr" d="M523 240 V270 H101 V88"/>
+
+  <rect class="box" x="16" y="270" width="728" height="36" rx="10"/>
+  <text class="t" x="380" y="293" text-anchor="middle">node-status · node-output · node-error events stream back — status dots flip queued → running → done</text>
+</svg>
